@@ -42,4 +42,4 @@ python app.py
 
 The core model training, hyperparameter tuning, and cross-dataset evaluation were conducted separately. 
 
-🔗 **[View the full training pipeline and experimental results on Kaggle]([https://www.kaggle.com/code/fantasticbrad/deepfake-detection-system])**
+ **[View the full training pipeline and experimental results on Kaggle](https://www.kaggle.com/code/fantasticbrad/deepfake-detection-system)**
