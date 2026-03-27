@@ -1,0 +1,6 @@
+@echo off
+title Deepfake Detection System Launcher
+echo Starting Deepfake Detection System...
+echo Loading AI Model Weights, please wait...
+python app.py
+pause
